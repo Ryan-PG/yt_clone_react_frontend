@@ -14,6 +14,9 @@ A modern, responsive React frontend for a YouTube-like video platform. Features 
 - **Infinite Scroll**: Load more videos as you scroll (optional)
 - **Search & Filter**: Find videos by title or uploader (optional)
 
+## Backend Codes
+https://github.com/Ryan-PG/yt_clone_django_backend
+
 ## 📋 Prerequisites
 
 - Node.js (v14 or higher)
